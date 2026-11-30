@@ -31,15 +31,15 @@
 
 ---
 
-### `01 // ABOUT ME`
+### `ABOUT ME`
 
 ```ts
 export const developer = {
   name: "Gurjinder Singh",
   role: "Frontend-Focused Full Stack Developer",
   location: "Mohali, Chandigarh, India 🇮🇳",
-  experience: "2+ years",
-  projectsShipped: "5+ production apps",
+  experience: "2.5+ years",
+  projectsShipped: "8+ production apps",
   focus: ["React.js", "Next.js", "Real-Time Systems", "Scalable UI Architecture"],
 };
 ```
@@ -104,7 +104,7 @@ export const developer = {
 <div align="center">
 
 **HAVE AN IDEA? LET'S SHAPE IT.**  
-📫 `gurjinder.developer@gmail.com` • 📱 `+91 62833 31557`
+📫 `gurjinder.developer@gmail.com`
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FF5400&height=95&section=footer" width="100%" alt="Footer Wave" />
 
