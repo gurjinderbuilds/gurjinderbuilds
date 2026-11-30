@@ -18,6 +18,9 @@
 <br /><br />
 
 <!-- Studio Pill Badges -->
+<a href="https://gurjinderbuilds.live">
+  <img src="https://img.shields.io/badge/PORTFOLIO_%E2%86%97-FF5400?style=for-the-badge&logo=vercel&logoColor=FDF8F5" alt="Portfolio" />
+</a>
 <a href="https://linkedin.com/in/gurjinder-singh-a92a9b2b7">
   <img src="https://img.shields.io/badge/LINKEDIN-0E0E10?style=for-the-badge&logo=linkedin&logoColor=FF5400" alt="LinkedIn" />
 </a>
