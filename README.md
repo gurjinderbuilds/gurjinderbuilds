@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- Editorial Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5400,100:F9E2E1&height=210&section=header&text=GURJINDER%20SINGH&fontSize=52&fontColor=0E0E10&fontAlignY=38&desc=CREATIVE%20FULL%20STACK%20DEVELOPER%20%E2%80%A2%202%2B%20YEARS%20SHIPPING%20PRODUCTION%20APPS&descSize=14&descAlignY=62&animation=fadeIn" width="100%" alt="Gurjinder Singh Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5400,100:F9E2E1&height=210&section=header&text=GURJINDER%20SINGH&fontSize=52&fontColor=0E0E10&fontAlignY=38&desc=CREATIVE%20FULL%20STACK%20DEVELOPER%20%E2%80%A2%202.5%2B%20YEARS%20SHIPPING%20PRODUCTION%20APPS&descSize=14&descAlignY=62&animation=fadeIn" width="100%" alt="Gurjinder Singh Banner" />
 
 <br />
 
@@ -53,7 +53,7 @@ export const developer = {
 
 ---
 
-### `02 // PERSONAL CREATIONS`
+### `PERSONAL CREATIONS`
 
 | Project | Year | Description | Stack | Live |
 | :--- | :---: | :--- | :--- | :---: |
@@ -65,7 +65,7 @@ export const developer = {
 
 ---
 
-### `03 // CORE TECH ARSENAL`
+### `CORE TECH ARSENAL`
 
 **Frontend**  
 ![React](https://img.shields.io/badge/React.js-0E0E10?style=for-the-badge&logo=react&logoColor=FF5400)
@@ -90,14 +90,7 @@ export const developer = {
 ![Vercel](https://img.shields.io/badge/Vercel-0E0E10?style=for-the-badge&logo=vercel&logoColor=FDF8F5)
 ![Git](https://img.shields.io/badge/Git-0E0E10?style=for-the-badge&logo=git&logoColor=FF5400)
 
----
 
-### `04 // GITHUB ANALYTICS`
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=gurjinderbuilds&show_icons=true&bg_color=FDF8F5&title_color=FF5400&icon_color=FF5400&text_color=0E0E10&border_color=FF5400&border_radius=16&hide_border=false" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gurjinderbuilds&layout=compact&bg_color=FDF8F5&title_color=FF5400&text_color=0E0E10&border_color=FF5400&border_radius=16&hide_border=false" alt="Top Languages" />
-</div>
 
 ---
 
